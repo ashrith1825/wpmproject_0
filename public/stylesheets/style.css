@@ -6,3 +6,28 @@ body {
 a {
   color: #00B7FF;
 }
+
+.navbar {
+  margin-bottom: 20px;
+}
+
+.card {
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.footer {
+  margin-top: 50px;
+  padding: 20px 0;
+  background-color: #f8f9fa;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+  
+  .navbar-nav {
+    padding: 10px 0;
+  }
+}

@@ -2,14 +2,22 @@
   "name": "sports-central-portal",
   "version": "1.0.0",
   "description": "A sports information portal built with Express and Pug",
-  "main": "app.js",
+  "private": true,
   "scripts": {
-    "start": "node app.js"
+    "start": "node ./bin/www",
+    "dev": "nodemon ./bin/www"
+  },
+  "engines": {
+    "node": ">=14.0.0"
   },
   "dependencies": {
     "cookie-parser": "^1.4.6",
+    "debug": "^4.3.4",
     "express": "^4.18.2",
     "morgan": "^1.10.0",
     "pug": "^3.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
   }
 }
